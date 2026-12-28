@@ -1,0 +1,7 @@
+{
+  "name": "what-if-cartoon",
+  "version": "1.0.0",
+  "description": "Make horizontal \"What if you...\" cartoons with Claude: 12 measured style rules, ten prompts in order, a starter project with the character rig and the school yard, and automatic checks.",
+  "author": { "name": "WinkLore" },
+  "homepage": "https://github.com/WinkLore/what-if-cartoon-skill"
+}

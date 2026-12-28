@@ -1,0 +1,11 @@
+{
+  "name": "winklore-what-if",
+  "owner": { "name": "WinkLore" },
+  "plugins": [
+    {
+      "name": "what-if-cartoon",
+      "source": "./plugins/what-if-cartoon",
+      "description": "Make horizontal \"What if you...\" cartoons with Claude: flat paper characters painted to look 3D, inside a painted 3D world."
+    }
+  ]
+}
